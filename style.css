@@ -571,7 +571,7 @@ input[type="email"]:focus{
     /* HERO STYLING */
 
     h1{
-        font-size: 3.6rem;
+        font-size: 3.4rem;
     }
 
     .content{
@@ -588,7 +588,12 @@ input[type="email"]:focus{
 
     /* section 1 */
     h2{
-        font-size: 3rem;
+        font-size: 2.3rem;
+    }
+
+    /* section 3 */
+    .text-center h2{
+        font-size: 2.3rem;
     }
 
     /* section 4 */
@@ -598,17 +603,17 @@ input[type="email"]:focus{
 }
 
 .app-container .content h2{
-    font-size: 3.5rem;
+    font-size: 2.3rem;
   }
 
-/* .app-container .content h5,
-p{
-    text-align: center;
-} */
+/* section 5 */
 
-
-
+.text-center h2{
+    font-size: 2.3rem;
+}
 
 }
+
+
 
 
